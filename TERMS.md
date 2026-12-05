@@ -1,22 +1,4 @@
-# Doki Launcher — Kullanım Koşulları
-
-Yürürlük tarihi: 5 Aralık 2026 · Sürüm 1.3
-
-Doki Launcher'ı ("Doki") kurarak ya da kullanarak bu koşulları kabul etmiş olursun.
-
-1. **Ücretsiz kullanım.** Doki ücretsizdir. Kişisel kullanım için kurabilir ve kullanabilirsin.
-2. **Olduğu gibi.** Doki "olduğu gibi" sunulur. Çalışacağına, hatasız olacağına ya da belirli bir amaca uygun olduğuna dair bir garanti verilmez. Yasaların izin verdiği ölçüde, Doki'nin kullanımından doğan veri kaybı ya da başka zararlardan geliştirici sorumlu tutulamaz. Önemli dünyalarını ve dosyalarını yedeklemeni öneririz.
-3. **Oyunlar ve hesaplar.** Doki oyunları satmaz ve dağıtmaz. Yalnızca senin bilgisayarında kurulu olanları gösterir ve başlatır. Her oyunun ve platformun (Steam, Epic, Microsoft, Mojang ve diğerleri) kendi kullanım koşullarına uymak senin sorumluluğundur.
-4. **Minecraft.** Minecraft profilleri için **lisanslı bir Minecraft: Java Edition** gerekir. Doki, lisanssız ("crack") oyun açmayı desteklemez. Doki; Mojang, Microsoft, Modrinth, CurseForge ya da başka herhangi bir şirketle bağlantılı değildir ve onlar tarafından onaylanmamıştır.
-5. **Modlar.** Doki'nin kurduğu modlar, yazarlarının mülküdür ve kendi lisanslarına tabidir. Doki modları kendisi barındırmaz, kaynağından (örneğin Modrinth) indirir. "İsteğe bağlı" modları sen seçersen, onların lisans koşullarını kabul etmiş olursun.
-6. **Hile ve kötüye kullanım.** Doki'yi; oyunların, sunucuların ya da hile korumalarının kurallarını çiğnemek, başkalarına zarar vermek ya da yasa dışı işler için kullanmamalısın.
-7. **Üçüncü taraf servisler.** Doki bazı özellikler için başka servislere bağlanır (bkz. Gizlilik Politikası). O servislerin kesintisi ya da değişikliği nedeniyle bir özellik çalışmayabilir.
-8. **Değişiklikler.** Bu koşullar güncellenebilir. Önemli değişiklikler Doki'de duyurulur. Güncellemeden sonra kullanmaya devam etmen, yeni koşulları kabul ettiğin anlamına gelir.
-9. **İletişim:** https://github.com/Dokiskos/doki-launcher/issues
-
----
-
-# Doki Launcher — Terms of Use (English)
+# Doki Launcher — Terms of Use
 
 Effective: December 5, 2026 · Version 1.3
 
@@ -31,3 +13,21 @@ By installing or using Doki Launcher ("Doki") you agree to these terms.
 7. **Third-party services** may change or become unavailable, which can stop a feature from working.
 8. **Changes** to these terms will be announced in Doki; continued use means acceptance.
 9. **Contact:** https://github.com/Dokiskos/doki-launcher/issues
+
+---
+
+# Doki Launcher — Kullanım Koşulları (Türkçe)
+
+Yürürlük tarihi: 5 Aralık 2026 · Sürüm 1.3
+
+Doki Launcher'ı ("Doki") kurarak ya da kullanarak bu koşulları kabul etmiş olursun.
+
+1. **Ücretsiz kullanım.** Doki ücretsizdir. Kişisel kullanım için kurabilir ve kullanabilirsin.
+2. **Olduğu gibi.** Doki "olduğu gibi" sunulur. Çalışacağına, hatasız olacağına ya da belirli bir amaca uygun olduğuna dair bir garanti verilmez. Yasaların izin verdiği ölçüde, Doki'nin kullanımından doğan veri kaybı ya da başka zararlardan geliştirici sorumlu tutulamaz. Önemli dünyalarını ve dosyalarını yedeklemeni öneririz.
+3. **Oyunlar ve hesaplar.** Doki oyunları satmaz ve dağıtmaz. Yalnızca senin bilgisayarında kurulu olanları gösterir ve başlatır. Her oyunun ve platformun (Steam, Epic, Microsoft, Mojang ve diğerleri) kendi kullanım koşullarına uymak senin sorumluluğundur.
+4. **Minecraft.** Minecraft profilleri için **lisanslı bir Minecraft: Java Edition** gerekir. Doki, lisanssız ("crack") oyun açmayı desteklemez. Doki; Mojang, Microsoft, Modrinth, CurseForge ya da başka herhangi bir şirketle bağlantılı değildir ve onlar tarafından onaylanmamıştır.
+5. **Modlar.** Doki'nin kurduğu modlar, yazarlarının mülküdür ve kendi lisanslarına tabidir. Doki modları kendisi barındırmaz, kaynağından (örneğin Modrinth) indirir. "İsteğe bağlı" modları sen seçersen, onların lisans koşullarını kabul etmiş olursun.
+6. **Hile ve kötüye kullanım.** Doki'yi; oyunların, sunucuların ya da hile korumalarının kurallarını çiğnemek, başkalarına zarar vermek ya da yasa dışı işler için kullanmamalısın.
+7. **Üçüncü taraf servisler.** Doki bazı özellikler için başka servislere bağlanır (bkz. Gizlilik Politikası). O servislerin kesintisi ya da değişikliği nedeniyle bir özellik çalışmayabilir.
+8. **Değişiklikler.** Bu koşullar güncellenebilir. Önemli değişiklikler Doki'de duyurulur. Güncellemeden sonra kullanmaya devam etmen, yeni koşulları kabul ettiğin anlamına gelir.
+9. **İletişim:** https://github.com/Dokiskos/doki-launcher/issues
