@@ -20,6 +20,7 @@ In the `%APPDATA%\Doki Launcher` folder:
 - game list, your settings, cover-art cache
 - your SteamGridDB API key, if you entered one
 - your Minecraft profiles, their mods and mod history (for undo)
+- a log file (`logs\sovereign.log`) of what the app did and any errors, for troubleshooting; it is never sent anywhere
 
 You can choose to delete this folder when uninstalling Sovereign.
 
@@ -72,6 +73,7 @@ Sovereign Client ("Sovereign"), Windows için ücretsiz bir oyun başlatıcısı
 - oyun listesi, ayarların, kapak görselleri önbelleği
 - girdiysen SteamGridDB API anahtarın
 - Minecraft profillerin, modları ve mod geçmişi (geri alma için)
+- sorun çözmek için uygulamanın ne yaptığını ve hataları yazan bir günlük dosyası (`logs\sovereign.log`); hiçbir yere gönderilmez
 
 Sovereign'i kaldırırken bu klasörü silmeyi seçebilirsin.
 
