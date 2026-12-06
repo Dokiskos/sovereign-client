@@ -1,28 +1,34 @@
-# Doki Launcher
+# Sovereign Client
 
-A lightweight Windows game launcher that puts all your PC games in one place. Built with Rust and Tauri 2.
+A lightweight Windows game launcher that puts all your PC games in one place, with a full Minecraft client on its other half. Built with Rust and Tauri 2.
 
-> The source code is currently private. This repository is the project's public page.
+**[Download the latest version](https://github.com/Dokiskos/sovereign-client/releases/latest)** · Windows 10 and 11 (x64)
 
-## What it does today (v0.2.1)
+> The source code is currently private. This repository is the project's public page and release channel.
 
-- **One library for all your games.** Doki finds installed games from Steam, Epic Games, GOG, EA, Ubisoft Connect, Battle.net, Xbox, Riot and Roblox automatically. Other games can be added by hand.
-- **Cover art.** Covers come from the Steam cache and store, and optionally from SteamGridDB. When there is no cover, the game's own icon is used.
-- **Stays out of the way.** When a game starts, Doki closes its window and waits in the tray, freeing its memory. It comes back when the game ends.
-- **Native and light.** Rust back end with a small web UI. Free, with no ads, no accounts and no telemetry.
+## Games
 
-## In development: Minecraft
+- **One library for all your games.** Finds installed games from Steam, Epic Games, GOG, EA, Ubisoft Connect, Battle.net, Xbox, Riot and Roblox automatically. Other games can be added by hand, and any game can be hidden.
+- **Cover art** from the Steam cache and store, or the game's own icon.
+- **Stays out of the way.** When a game starts, the window closes and the app waits in the tray, freeing its memory. It comes back when the game ends.
+- **Discord Rich Presence** shows what you play (can be turned off).
 
-- Separate Minecraft instances for any version, with vanilla, Fabric, Forge or NeoForge.
-- **Doki Client** instances: a ready-made Fabric performance and HUD bundle for Minecraft 1.16.5 to 26.3.
-- Mod and modpack browser for Modrinth and CurseForge, with automatic dependency handling and one-click undo.
-- Mods are always downloaded from their original source (Modrinth CDN or the CurseForge API/CDN), so every download counts for the author. Mods whose authors disabled third-party distribution are not downloaded. The user is sent to the mod's page instead.
+## Minecraft
+
+- Separate profiles for any version, with vanilla, Fabric, Forge or NeoForge, launched through the official Minecraft Launcher.
+- **Sovereign Client** profiles: a ready-made Fabric performance and HUD bundle.
+- Browse and install mods, resource packs and shaders from Modrinth, with dependency handling and one-click undo.
+- Import Modrinth modpacks (`.mrpack`) and instances of the CurseForge app.
 - Requires a legitimate copy of Minecraft: Java Edition.
 
-## Platform
+## Updates
 
-Windows 10 and 11 (x64). Requires the WebView2 runtime, which ships with Windows 11.
+The app checks this repository's releases and installs signed updates (can be turned off in Settings).
+
+## Free, private
+
+No ads, no accounts, no telemetry. See the [Privacy Policy](PRIVACY.md) and [Terms](TERMS.md).
 
 ## Not affiliated
 
-Doki Launcher is not affiliated with Mojang, Microsoft, CurseForge, Overwolf, Modrinth, Valve, Epic Games or any other platform it supports.
+Sovereign Client is not affiliated with Mojang, Microsoft, CurseForge, Overwolf, Modrinth, Valve, Epic Games, Discord or any other platform it supports.
