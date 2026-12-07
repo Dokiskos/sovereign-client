@@ -1,6 +1,6 @@
 # Sovereign Client — Privacy Policy
 
-Effective: December 7, 2026 · Version 1.4
+Effective: December 7, 2026 · Version 1.5
 
 Sovereign Client ("Sovereign") is a free game launcher for Windows. This page explains what information Sovereign uses and what it connects to.
 
@@ -41,7 +41,8 @@ Only when you use the related feature. Requests to these services are covered by
 | GitHub (official-stockfish/Stockfish releases) | Downloading the Stockfish chess engine the first time you open Chess | No personal information |
 | e4mc | A public address for your world, so friends can join (when you open to LAN in the game) | The game traffic of players who join; anyone with the address can try to connect |
 | playit.gg (and its GitHub releases) | Linking your free playit account, its program, and a stable public address for the servers you start | The link request and your playit agent key; the game traffic of players who join; anyone with the address can try to connect |
-| Discord app on your computer (Rich Presence) | Showing on your Discord profile that you use Sovereign and which game you are playing (can be turned off in Settings) | The game's name and when it started; Discord shares this with people who can see your profile |
+| Discord app on your computer (Rich Presence) | Showing on your Discord profile that you use Sovereign and which game you are playing (can be turned off in Settings) | The game's name and when it started, and where in it you are: the Minecraft server's address (never a bare IP address) or the Roblox experience; Discord shares this with people who can see your profile |
+| Roblox (apis.roblox.com, games.roblox.com) | The name of the Roblox experience you joined, for your Discord status | The experience's place number |
 
 As with any internet request, your IP address is visible to these services. Sovereign adds no personal information.
 
@@ -58,7 +59,7 @@ Questions: https://github.com/Dokiskos/sovereign-client/issues
 
 # Sovereign Client — Gizlilik Politikası (Türkçe)
 
-Yürürlük tarihi: 7 Aralık 2026 · Sürüm 1.4
+Yürürlük tarihi: 7 Aralık 2026 · Sürüm 1.5
 
 Sovereign Client ("Sovereign"), Windows için ücretsiz bir oyun başlatıcısıdır. Bu metin Sovereign'in hangi bilgileri kullandığını ve nereye bağlandığını anlatır.
 
@@ -99,7 +100,8 @@ Sovereign yalnızca ilgili özelliği kullandığında şu servislere bağlanır
 | GitHub (official-stockfish/Stockfish sürümleri) | Satranç'ı ilk açtığında Stockfish satranç motorunu indirme | Hiçbir kişisel bilgi |
 | e4mc | Arkadaşlarının girebilmesi için dünyana herkese açık bir adres (oyunda LAN'a açtığında) | Bağlanan oyuncuların oyun trafiği; adresi bilen herkes bağlanmayı deneyebilir |
 | playit.gg (ve GitHub'daki sürümleri) | Ücretsiz playit hesabını bağlama, programı ve başlattığın sunucular için sabit, herkese açık bir adres | Bağlama isteği ve playit anahtarın; bağlanan oyuncuların oyun trafiği; adresi bilen herkes bağlanmayı deneyebilir |
-| Bilgisayarındaki Discord uygulaması (Rich Presence) | Discord profilinde Sovereign'i kullandığını ve hangi oyunu oynadığını göstermek (Ayarlar'dan kapatılabilir) | Oyunun adı ve başlama zamanı. Discord bunu profilini görebilen kişilere gösterir |
+| Bilgisayarındaki Discord uygulaması (Rich Presence) | Discord profilinde Sovereign'i kullandığını ve hangi oyunu oynadığını göstermek (Ayarlar'dan kapatılabilir) | Oyunun adı, başlama zamanı ve oyunda nerede olduğun: Minecraft sunucusunun adresi (çıplak IP adresi asla) ya da Roblox deneyimi. Discord bunu profilini görebilen kişilere gösterir |
+| Roblox (apis.roblox.com, games.roblox.com) | Discord durumun için girdiğin Roblox deneyiminin adı | Deneyimin yer numarası |
 
 Bu isteklerde, internetin doğası gereği IP adresin ilgili servise görünür. Sovereign ayrıca hiçbir kişisel bilgi eklemez.
 
