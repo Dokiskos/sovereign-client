@@ -1,6 +1,6 @@
 # Sovereign Client — Privacy Policy
 
-Effective: December 7, 2026 · Version 1.5
+Effective: December 7, 2026 · Version 1.6
 
 Sovereign Client ("Sovereign") is a free game launcher for Windows. This page explains what information Sovereign uses and what it connects to.
 
@@ -13,6 +13,7 @@ Sovereign Client ("Sovereign") is a free game launcher for Windows. This page ex
 - **Installed games:** install records and files of Steam, Epic Games, GOG, EA, Ubisoft Connect, Battle.net, Xbox, Riot, Roblox and Minecraft.
 - **Profile card:** your Steam display name and avatar from Steam's local files, or your Windows user name if Steam is not installed. Only shown on screen.
 - **Running programs:** to notice when a game you launched has closed. The list is not stored.
+- **Screen and sound (Clips, off unless you turn it on):** while what you chose to record is on screen (a game launched from Sovereign, the whole screen always, or one app while it runs), the last seconds of your main screen and of your PC's sound are kept in a temporary folder that is overwritten as you play and deleted when recording stops. A clip is saved only when you press the clip key, into your clips folder (`Videos\Sovereign Client` unless you choose another). Clips are never uploaded.
 - **Minecraft:** Sovereign adds its profiles to the official Minecraft Launcher's `launcher_profiles.json`, taking a backup before its first change. Sovereign never reads or stores Microsoft or Minecraft account details, passwords or sign-in tokens.
 
 ## Stored on your computer
@@ -22,6 +23,7 @@ In the `%APPDATA%\Doki Launcher` folder:
 - your Minecraft profiles, their mods and mod history (for undo), and the worlds of servers you start
 - the Stockfish chess engine and its license, once you open Chess
 - the playit.gg program and your playit agent key, once you link playit for a server
+- the ffmpeg program and its license, once you turn on Clips, and the temporary clip buffer while recording
 - a log file (`logs\sovereign.log`) of what the app did and any errors, for troubleshooting; it is never sent anywhere
 
 You can choose to delete this folder when uninstalling Sovereign.
@@ -39,6 +41,7 @@ Only when you use the related feature. Requests to these services are covered by
 | Microsoft (winget) and minecraft.net | Installing the official Minecraft Launcher (only if you click Install) | Windows' own install request |
 | GitHub (Dokiskos/sovereign-client releases) | Checking for and downloading Sovereign updates (can be turned off in Settings) | Sovereign's version in the request header |
 | GitHub (official-stockfish/Stockfish releases) | Downloading the Stockfish chess engine the first time you open Chess | No personal information |
+| GitHub (GyanD/codexffmpeg releases) | Downloading the ffmpeg program the first time you turn on Clips | No personal information |
 | e4mc | A public address for your world, so friends can join (when you open to LAN in the game) | The game traffic of players who join; anyone with the address can try to connect |
 | playit.gg (and its GitHub releases) | Linking your free playit account, its program, and a stable public address for the servers you start | The link request and your playit agent key; the game traffic of players who join; anyone with the address can try to connect |
 | Discord app on your computer (Rich Presence) | Showing on your Discord profile that you use Sovereign and which game you are playing (can be turned off in Settings) | The game's name and when it started, and where in it you are: the Minecraft server's address (never a bare IP address) or the Roblox experience; Discord shares this with people who can see your profile |
@@ -59,7 +62,7 @@ Questions: https://github.com/Dokiskos/sovereign-client/issues
 
 # Sovereign Client — Gizlilik Politikası (Türkçe)
 
-Yürürlük tarihi: 7 Aralık 2026 · Sürüm 1.5
+Yürürlük tarihi: 7 Aralık 2026 · Sürüm 1.6
 
 Sovereign Client ("Sovereign"), Windows için ücretsiz bir oyun başlatıcısıdır. Bu metin Sovereign'in hangi bilgileri kullandığını ve nereye bağlandığını anlatır.
 
@@ -72,6 +75,7 @@ Sovereign Client ("Sovereign"), Windows için ücretsiz bir oyun başlatıcısı
 - **Kurulu oyunlar:** Steam, Epic Games, GOG, EA, Ubisoft Connect, Battle.net, Xbox, Riot, Roblox ve Minecraft'ın kurulum kayıtları ve dosyaları okunur.
 - **Profil kartı:** Steam'in bilgisayarındaki dosyalarından kullanıcı adın ve avatarın. Steam yoksa Windows kullanıcı adın. Sadece ekranda gösterilir.
 - **Çalışan programlar:** başlattığın oyunun ne zaman kapandığını anlamak için. Liste kaydedilmez.
+- **Ekran ve ses (Klipler, sen açmadıkça kapalı):** kaydetmeyi seçtiğin şey ekrandayken (Sovereign'den başlattığın bir oyun, her zaman tüm ekran ya da çalıştığı sürece bir uygulama) ana ekranının ve bilgisayarının sesinin son saniyeleri, oynadıkça üzerine yazılan ve kayıt bitince silinen geçici bir klasörde tutulur. Klip yalnızca klip tuşuna bastığında klip klasörüne (başka birini seçmediysen `Videos\Sovereign Client`) kaydedilir. Klipler hiçbir yere yüklenmez.
 - **Minecraft:** resmî Minecraft Launcher'ın `launcher_profiles.json` dosyasına Sovereign profilleri eklenir. İlk değişiklikten önce dosyanın bir yedeği alınır. Sovereign, Microsoft ya da Minecraft hesap bilgilerini, şifreleri veya giriş anahtarlarını okumaz ve saklamaz.
 
 ## Bilgisayarına kaydedilenler
@@ -81,6 +85,7 @@ Sovereign Client ("Sovereign"), Windows için ücretsiz bir oyun başlatıcısı
 - Minecraft profillerin, modları ve mod geçmişi (geri alma için) ve açtığın sunucuların dünyaları
 - Satranç'ı açtığında Stockfish satranç motoru ve lisansı
 - sunucu için playit'i bağladığında playit.gg programı ve playit anahtarın
+- Klipler'i açtığında ffmpeg programı ve lisansı; kayıt sürerken geçici klip arabelleği
 - sorun çözmek için uygulamanın ne yaptığını ve hataları yazan bir günlük dosyası (`logs\sovereign.log`); hiçbir yere gönderilmez
 
 Sovereign'i kaldırırken bu klasörü silmeyi seçebilirsin.
@@ -98,6 +103,7 @@ Sovereign yalnızca ilgili özelliği kullandığında şu servislere bağlanır
 | Microsoft (winget) ve minecraft.net | Resmî Minecraft Launcher kurulumu (sadece sen "Kur"a basarsan) | Windows'un kendi kurulum isteği |
 | GitHub (Dokiskos/sovereign-client sürümleri) | Sovereign güncellemelerini kontrol etme ve indirme (Ayarlar'dan kapatılabilir) | İstek başlığında Sovereign'in sürümü |
 | GitHub (official-stockfish/Stockfish sürümleri) | Satranç'ı ilk açtığında Stockfish satranç motorunu indirme | Hiçbir kişisel bilgi |
+| GitHub (GyanD/codexffmpeg sürümleri) | Klipler'i ilk açtığında ffmpeg programını indirme | Hiçbir kişisel bilgi |
 | e4mc | Arkadaşlarının girebilmesi için dünyana herkese açık bir adres (oyunda LAN'a açtığında) | Bağlanan oyuncuların oyun trafiği; adresi bilen herkes bağlanmayı deneyebilir |
 | playit.gg (ve GitHub'daki sürümleri) | Ücretsiz playit hesabını bağlama, programı ve başlattığın sunucular için sabit, herkese açık bir adres | Bağlama isteği ve playit anahtarın; bağlanan oyuncuların oyun trafiği; adresi bilen herkes bağlanmayı deneyebilir |
 | Bilgisayarındaki Discord uygulaması (Rich Presence) | Discord profilinde Sovereign'i kullandığını ve hangi oyunu oynadığını göstermek (Ayarlar'dan kapatılabilir) | Oyunun adı, başlama zamanı ve oyunda nerede olduğun: Minecraft sunucusunun adresi (çıplak IP adresi asla) ya da Roblox deneyimi. Discord bunu profilini görebilen kişilere gösterir |
