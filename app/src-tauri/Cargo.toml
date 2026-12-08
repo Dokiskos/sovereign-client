@@ -1,0 +1,45 @@
+[package]
+name = "aurum-app"
+version = "1.9.6"
+description = "Doki Launcher game library"
+authors = ["you"]
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset", "tray-icon"] }
+serde = { version = "1", features = ["derive"] }
+aurum-library = { path = "../../crates/aurum-library" }
+aurum-minecraft = { path = "../../crates/aurum-minecraft" }
+serde_json = "1"
+sysinfo = { version = "0.37", default-features = false, features = ["system"] }
+log = "0.4"
+env_logger = "0.11"
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "2"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+sha2 = "0.10"
+zip = "2"
+base64 = "0.22"
+ed25519-dalek = "2"
+winreg = "0.56"
+discord-rich-presence = "1.1.0"
+wasapi = "0.28"
+tauri-plugin-global-shortcut = "2"
+
+[dev-dependencies]
+# Only for the doki-sign example's keygen.
+getrandom = "0.3"
+
+

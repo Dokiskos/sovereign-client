@@ -1,0 +1,47 @@
+---- Minecraft Crash Report ----
+// Ouch. That hurt :(
+
+Time: 2026-12-05 14:03:11
+Description: Rendering overlay
+
+java.lang.NullPointerException: Cannot invoke "net.minecraft.class_1058.method_4594()" because "sprite" is null
+	at net.caffeinemc.mods.sodium.client.render.chunk.compile.ChunkBuilderMeshingTask.execute(ChunkBuilderMeshingTask.java:120)
+	at net.minecraft.class_425.method_25394(class_425.java:131)
+	at net.minecraft.class_757.method_3192(class_757.java:1001)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at net.caffeinemc.mods.sodium.client.render.chunk.compile.ChunkBuilderMeshingTask.execute(ChunkBuilderMeshingTask.java:120)
+	at net.minecraft.class_425.method_25394(class_425.java:131)
+Suspected Mods: Sodium (sodium)
+
+-- Overlay render details --
+Details:
+	Overlay name: net.minecraft.class_425
+Stacktrace:
+	at net.minecraft.class_757.method_3192(class_757.java:1001)
+	at net.minecraft.class_310.method_1523(class_310.java:1269)
+Suspected Mods: 
+	Sodium (sodium), Version: 0.6.13+mc1.21.1
+		Issue tracker URL: https://github.com/CaffeineMC/sodium/issues
+		at TRANSFORMER/sodium@0.6.13/net.caffeinemc.mods.sodium.client.SodiumClientMod
+	Fabric API (fabric-api), Version: 0.116.7+1.21.1
+		Issue tracker URL: https://github.com/FabricMC/fabric/issues
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 21.0.7, Microsoft
+	Memory available: 4096 MB
+	Fabric Mods: 
+		fabric-api: Fabric API 0.116.7+1.21.1
+		fabricloader: Fabric Loader 0.16.14
+		sodium: Sodium 0.6.13+mc1.21.1
+	Launched Version: fabric-loader-0.16.14-1.21.1

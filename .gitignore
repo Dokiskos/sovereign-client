@@ -1,0 +1,10 @@
+node_modules/
+target/
+dist/
+kurulum/
+.superpowers/
+build-installer.log
+c.json
+*.local.json
+.env
+*.log

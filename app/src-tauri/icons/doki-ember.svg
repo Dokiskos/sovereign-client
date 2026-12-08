@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ef4444"/>
+      <stop offset="0.55" stop-color="#f9693a"/>
+      <stop offset="1" stop-color="#ff9a3c"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffeedd"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="128" height="128" rx="0"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="128" height="128" fill="url(#bg)"/>
+    <g transform="translate(12 12) scale(.8125)" fill="url(#petal)">
+      <path d="M64 60C51 50 47 30 55 21c3-3 7-2 9 2 2-4 6-5 9-2 8 9 4 29-9 39z"/>
+      <path d="M64 60C51 50 47 30 55 21c3-3 7-2 9 2 2-4 6-5 9-2 8 9 4 29-9 39z" transform="rotate(72 64 64)"/>
+      <path d="M64 60C51 50 47 30 55 21c3-3 7-2 9 2 2-4 6-5 9-2 8 9 4 29-9 39z" transform="rotate(144 64 64)"/>
+      <path d="M64 60C51 50 47 30 55 21c3-3 7-2 9 2 2-4 6-5 9-2 8 9 4 29-9 39z" transform="rotate(216 64 64)"/>
+      <path d="M64 60C51 50 47 30 55 21c3-3 7-2 9 2 2-4 6-5 9-2 8 9 4 29-9 39z" transform="rotate(288 64 64)"/>
+    </g>
+  </g>
+</svg>
+

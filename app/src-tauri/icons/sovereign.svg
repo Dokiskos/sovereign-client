@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a191f"/>
+      <stop offset="1" stop-color="#0B0B0D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#F7EBC0"/>
+      <stop offset="0.45" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#9C7A22"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="128" height="128" rx="0"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="128" height="128" fill="url(#bg)"/>
+    <rect width="128" height="128" fill="url(#glow)"/>
+    <g fill="url(#gold)" transform="translate(0 -1)">
+      <path d="M64 18 L104 46 V60 L64 32 L24 60 V46 Z"/>
+      <path d="M64 46 L104 74 V88 L64 60 L24 88 V74 Z"/>
+      <path d="M64 74 L104 102 V112 L64 88 L24 112 V102 Z"/>
+    </g>
+  </g>
+</svg>
